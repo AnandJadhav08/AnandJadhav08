@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="990" height="310" viewBox="0 0 990 310" role="img" aria-labelledby="title desc">
+  <title id="title">GitHub contributions from October 1 to December 29, 2026</title>
+  <desc id="desc">Each tile is one day. October had 7 contributions, November had 1, and December had 14. The tallest column shows 7 contributions on December 23.</desc>
+  <defs>
+    <radialGradient id="night" cx="50%" cy="15%" r="90%">
+      <stop stop-color="#142946"/><stop offset="1" stop-color="#080f21"/>
+    </radialGradient>
+    <linearGradient id="tile" x2="0.8" y2="1">
+      <stop stop-color="#345078"/><stop offset="1" stop-color="#203659"/>
+    </linearGradient>
+    <linearGradient id="left" x2="0" y2="1">
+      <stop stop-color="#48f5dc"/><stop offset="1" stop-color="#1876df"/>
+    </linearGradient>
+    <linearGradient id="right" x2="0" y2="1">
+      <stop stop-color="#19baed"/><stop offset="1" stop-color="#3235ae"/>
+    </linearGradient>
+    <g id="day">
+      <path d="M-22 0v6L0 17 22 6V0" fill="#0b1831"/>
+      <path d="M-22 0v6L0 17V11" fill="#172948"/>
+      <path d="M-22 0 0-11 22 0 0 11Z" fill="url(#tile)" stroke="#426188" stroke-width=".7" stroke-linejoin="round"/>
+    </g>
+    <g id="count1">
+      <path d="M-22 -13V6L0 17V-2Z" fill="url(#left)"/>
+      <path d="M22 -13V6L0 17V-2Z" fill="url(#right)"/>
+      <path d="M-22 0 0-11 22 0 0 11Z" transform="translate(0 -13)" fill="#8dffef" stroke="#cbfff9" stroke-linejoin="round"/>
+    </g>
+    <g id="count2">
+      <path d="M-22 -26V6L0 17V-15Z" fill="url(#left)"/>
+      <path d="M22 -26V6L0 17V-15Z" fill="url(#right)"/>
+      <path d="M-22 0 0-11 22 0 0 11Z" transform="translate(0 -26)" fill="#8dffef" stroke="#cbfff9" stroke-linejoin="round"/>
+    </g>
+    <g id="count3">
+      <path d="M-22 -39V6L0 17V-28Z" fill="url(#left)"/>
+      <path d="M22 -39V6L0 17V-28Z" fill="url(#right)"/>
+      <path d="M-22 0 0-11 22 0 0 11Z" transform="translate(0 -39)" fill="#8dffef" stroke="#cbfff9" stroke-linejoin="round"/>
+    </g>
+    <g id="count5">
+      <path d="M-22 -65V6L0 17V-54Z" fill="url(#left)"/>
+      <path d="M22 -65V6L0 17V-54Z" fill="url(#right)"/>
+      <path d="M-22 0 0-11 22 0 0 11Z" transform="translate(0 -65)" fill="#8dffef" stroke="#cbfff9" stroke-linejoin="round"/>
+    </g>
+    <g id="count7">
+      <path d="M-22 -91V6L0 17V-80Z" fill="url(#left)"/>
+      <path d="M22 -91V6L0 17V-80Z" fill="url(#right)"/>
+      <path d="M-22 0 0-11 22 0 0 11Z" transform="translate(0 -91)" fill="#8dffef" stroke="#cbfff9" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <rect width="990" height="310" rx="22" fill="url(#night)"/>
+  <path d="M330 50v216M660 50v216" stroke="#283852"/>
+  <g font-family="DejaVu Sans, sans-serif" text-anchor="middle">
+    <g transform="translate(165 0)" id="October">
+      <use xlink:href="#day" x="-48" y="76"><title>October 4 · 0</title></use>
+      <use xlink:href="#day" x="-72" y="88"><title>October 11 · 0</title></use>
+      <use xlink:href="#day" x="-24" y="88"><title>October 5 · 0</title></use>
+      <use xlink:href="#count1" x="-96" y="100"><title>October 18 · 1</title></use>
+      <use xlink:href="#day" x="-48" y="100"><title>October 12 · 0</title></use>
+      <use xlink:href="#day" x="0" y="100"><title>October 6 · 0</title></use>
+      <use xlink:href="#day" x="-120" y="112"><title>October 25 · 0</title></use>
+      <use xlink:href="#count5" x="-72" y="112"><title>October 19 · 5</title></use>
+      <use xlink:href="#day" x="-24" y="112"><title>October 13 · 0</title></use>
+      <use xlink:href="#day" x="24" y="112"><title>October 7 · 0</title></use>
+      <use xlink:href="#day" x="72" y="112"><title>October 1 · 0</title></use>
+      <use xlink:href="#day" x="-96" y="124"><title>October 26 · 0</title></use>
+      <use xlink:href="#day" x="-48" y="124"><title>October 20 · 0</title></use>
+      <use xlink:href="#day" x="0" y="124"><title>October 14 · 0</title></use>
+      <use xlink:href="#day" x="48" y="124"><title>October 8 · 0</title></use>
+      <use xlink:href="#day" x="96" y="124"><title>October 2 · 0</title></use>
+      <use xlink:href="#day" x="-72" y="136"><title>October 27 · 0</title></use>
+      <use xlink:href="#day" x="-24" y="136"><title>October 21 · 0</title></use>
+      <use xlink:href="#day" x="24" y="136"><title>October 15 · 0</title></use>
+      <use xlink:href="#day" x="72" y="136"><title>October 9 · 0</title></use>
+      <use xlink:href="#day" x="120" y="136"><title>October 3 · 0</title></use>
+      <use xlink:href="#day" x="-48" y="148"><title>October 28 · 0</title></use>
+      <use xlink:href="#day" x="0" y="148"><title>October 22 · 0</title></use>
+      <use xlink:href="#day" x="48" y="148"><title>October 16 · 0</title></use>
+      <use xlink:href="#day" x="96" y="148"><title>October 10 · 0</title></use>
+      <use xlink:href="#day" x="-24" y="160"><title>October 29 · 0</title></use>
+      <use xlink:href="#day" x="24" y="160"><title>October 23 · 0</title></use>
+      <use xlink:href="#count1" x="72" y="160"><title>October 17 · 1</title></use>
+      <use xlink:href="#day" x="0" y="172"><title>October 30 · 0</title></use>
+      <use xlink:href="#day" x="48" y="172"><title>October 24 · 0</title></use>
+      <use xlink:href="#day" x="24" y="184"><title>October 31 · 0</title></use>
+      <text y="248" font-size="22" fill="#f5fbff" font-weight="bold">October</text>
+      <text y="279" font-size="18" fill="#7ef5e1">7 contributions · 3 days</text>
+    </g>
+    <g transform="translate(495 0)" id="November">
+      <use xlink:href="#count1" x="-24" y="76"><title>November 1 · 1</title></use>
+      <use xlink:href="#day" x="-48" y="88"><title>November 8 · 0</title></use>
+      <use xlink:href="#day" x="0" y="88"><title>November 2 · 0</title></use>
+      <use xlink:href="#day" x="-72" y="100"><title>November 15 · 0</title></use>
+      <use xlink:href="#day" x="-24" y="100"><title>November 9 · 0</title></use>
+      <use xlink:href="#day" x="24" y="100"><title>November 3 · 0</title></use>
+      <use xlink:href="#day" x="-96" y="112"><title>November 22 · 0</title></use>
+      <use xlink:href="#day" x="-48" y="112"><title>November 16 · 0</title></use>
+      <use xlink:href="#day" x="0" y="112"><title>November 10 · 0</title></use>
+      <use xlink:href="#day" x="48" y="112"><title>November 4 · 0</title></use>
+      <use xlink:href="#day" x="-120" y="124"><title>November 29 · 0</title></use>
+      <use xlink:href="#day" x="-72" y="124"><title>November 23 · 0</title></use>
+      <use xlink:href="#day" x="-24" y="124"><title>November 17 · 0</title></use>
+      <use xlink:href="#day" x="24" y="124"><title>November 11 · 0</title></use>
+      <use xlink:href="#day" x="72" y="124"><title>November 5 · 0</title></use>
+      <use xlink:href="#day" x="-96" y="136"><title>November 30 · 0</title></use>
+      <use xlink:href="#day" x="-48" y="136"><title>November 24 · 0</title></use>
+      <use xlink:href="#day" x="0" y="136"><title>November 18 · 0</title></use>
+      <use xlink:href="#day" x="48" y="136"><title>November 12 · 0</title></use>
+      <use xlink:href="#day" x="96" y="136"><title>November 6 · 0</title></use>
+      <use xlink:href="#day" x="-24" y="148"><title>November 25 · 0</title></use>
+      <use xlink:href="#day" x="24" y="148"><title>November 19 · 0</title></use>
+      <use xlink:href="#day" x="72" y="148"><title>November 13 · 0</title></use>
+      <use xlink:href="#day" x="120" y="148"><title>November 7 · 0</title></use>
+      <use xlink:href="#day" x="0" y="160"><title>November 26 · 0</title></use>
+      <use xlink:href="#day" x="48" y="160"><title>November 20 · 0</title></use>
+      <use xlink:href="#day" x="96" y="160"><title>November 14 · 0</title></use>
+      <use xlink:href="#day" x="24" y="172"><title>November 27 · 0</title></use>
+      <use xlink:href="#day" x="72" y="172"><title>November 21 · 0</title></use>
+      <use xlink:href="#day" x="48" y="184"><title>November 28 · 0</title></use>
+      <text y="248" font-size="22" fill="#f5fbff" font-weight="bold">November</text>
+      <text y="279" font-size="18" fill="#7ef5e1">1 contribution · 1 day</text>
+    </g>
+    <g transform="translate(825 0)" id="December">
+      <use xlink:href="#day" x="-48" y="82"><title>December 6 · 0</title></use>
+      <use xlink:href="#day" x="-72" y="94"><title>December 13 · 0</title></use>
+      <use xlink:href="#day" x="-24" y="94"><title>December 7 · 0</title></use>
+      <use xlink:href="#day" x="24" y="94"><title>December 1 · 0</title></use>
+      <use xlink:href="#day" x="-96" y="106"><title>December 20 · 0</title></use>
+      <use xlink:href="#day" x="-48" y="106"><title>December 14 · 0</title></use>
+      <use xlink:href="#day" x="0" y="106"><title>December 8 · 0</title></use>
+      <use xlink:href="#day" x="48" y="106"><title>December 2 · 0</title></use>
+      <use xlink:href="#day" x="-120" y="118"><title>December 27 · 0</title></use>
+      <use xlink:href="#day" x="-72" y="118"><title>December 21 · 0</title></use>
+      <use xlink:href="#day" x="-24" y="118"><title>December 15 · 0</title></use>
+      <use xlink:href="#day" x="24" y="118"><title>December 9 · 0</title></use>
+      <use xlink:href="#day" x="72" y="118"><title>December 3 · 0</title></use>
+      <use xlink:href="#count1" x="-96" y="130"><title>December 28 · 1</title></use>
+      <use xlink:href="#day" x="-48" y="130"><title>December 22 · 0</title></use>
+      <use xlink:href="#day" x="0" y="130"><title>December 16 · 0</title></use>
+      <use xlink:href="#day" x="48" y="130"><title>December 10 · 0</title></use>
+      <use xlink:href="#day" x="96" y="130"><title>December 4 · 0</title></use>
+      <use xlink:href="#count1" x="-72" y="142"><title>December 29 · 1</title></use>
+      <use xlink:href="#count7" x="-24" y="142"><title>December 23 · 7</title></use>
+      <use xlink:href="#day" x="24" y="142"><title>December 17 · 0</title></use>
+      <use xlink:href="#day" x="72" y="142"><title>December 11 · 0</title></use>
+      <use xlink:href="#day" x="120" y="142"><title>December 5 · 0</title></use>
+      <use xlink:href="#day" x="0" y="154"><title>December 24 · 0</title></use>
+      <use xlink:href="#count3" x="48" y="154"><title>December 18 · 3</title></use>
+      <use xlink:href="#day" x="96" y="154"><title>December 12 · 0</title></use>
+      <use xlink:href="#day" x="24" y="166"><title>December 25 · 0</title></use>
+      <use xlink:href="#day" x="72" y="166"><title>December 19 · 0</title></use>
+      <use xlink:href="#count2" x="48" y="178"><title>December 26 · 2</title></use>
+      <text y="248" font-size="22" fill="#f5fbff" font-weight="bold">December</text>
+      <text y="279" font-size="18" fill="#7ef5e1">14 contributions · 5 days</text>
+    </g>
+  </g>
+</svg>
