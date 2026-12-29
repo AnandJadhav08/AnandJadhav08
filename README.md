@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/code-keys.jpg" width="100%" alt="Three raised blue and teal keyboard keys spelling &lt;/&gt;">
+
 # Hi, I'm Anand Jadhav 👋
 
 ### Software developer | India
