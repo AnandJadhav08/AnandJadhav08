@@ -114,9 +114,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnandJadhav08/AnandJadhav08/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AnandJadhav08/AnandJadhav08/output/github-snake.svg">
-  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/AnandJadhav08/AnandJadhav08/output/github-snake-dark.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AnandJadhav08/AnandJadhav08/output/github-snake-dark.svg?v=green">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AnandJadhav08/AnandJadhav08/output/github-snake.svg?v=green">
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/AnandJadhav08/AnandJadhav08/output/github-snake-dark.svg?v=green" width="100%">
 </picture>
 
 <sub>Auto-updated daily via GitHub Actions (<code>.github/workflows/snake.yml</code>).</sub>
