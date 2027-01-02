@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="220" viewBox="0 0 630 220" role="img" aria-label="LearnReact — React learning project exploring components, state, and typed UI patterns.">
+<title>LearnReact — React learning project exploring components, state, and typed UI patterns.</title>
+<style>
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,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) format('woff2');}
+
+*{box-sizing:border-box}
+text{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
+.sq{transform-box:fill-box;transform-origin:center}
+
+.p-card{opacity:1;transform:translateY(0);animation:pCard 12s cubic-bezier(.22,1,.36,1) infinite;animation-delay:0.00s}
+@keyframes pCard{
+  0%,68%{opacity:1;transform:translateY(0)}
+  75%,79%{opacity:.2;transform:translateY(6px)}
+  86%,100%{opacity:1;transform:translateY(0)}
+}
+.p-sq{opacity:1;transform:scale(1);animation:pSq 12s ease-in-out infinite}
+@keyframes pSq{
+  0%,62%{opacity:1;transform:scale(1)}
+  70%{opacity:.15;transform:scale(.4)}
+  80%,100%{opacity:1;transform:scale(1)}
+}
+.ps0{animation-delay:0.00s}
+.ps1{animation-delay:0.08s}
+.ps2{animation-delay:0.16s}
+.ps3{animation-delay:0.24s}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  .sweep{opacity:0 !important}
+}
+</style>
+
+<rect x="1" y="1" width="628" height="218" rx="16" fill="#09130D" stroke="#1B3325" stroke-width="2"/>
+<g class="p-card">
+  <rect x="26" y="22" width="34" height="34" rx="9" fill="#112218" stroke="#1B3325" stroke-width="1"/>
+  <g transform="translate(34 30) scale(0.7500)" fill="none" stroke="#5CF28D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></g>
+  <text x="72" y="45" font-size="18" font-weight="700" fill="#F0FAF3">LearnReact</text>
+  <rect class="sq p-sq ps0" x="534" y="30" width="8" height="8" rx="2" fill="#144827"/><rect class="sq p-sq ps1" x="547" y="30" width="8" height="8" rx="2" fill="#1A7A3E"/><rect class="sq p-sq ps2" x="560" y="30" width="8" height="8" rx="2" fill="#26B857"/><rect class="sq p-sq ps3" x="573" y="30" width="8" height="8" rx="2" fill="#5CF28D"/>
+  <!-- Corner arrow -->
+  <g transform="translate(588 25)" fill="none" stroke="#26B857" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="2" y1="14" x2="14" y2="2"/>
+    <polyline points="6 2 14 2 14 10"/>
+  </g>
+  <line x1="28" y1="68" x2="602" y2="68" stroke="#1B3325" stroke-width="1"/>
+  <text x="30" y="98" font-size="14" font-weight="400" fill="#88AB96">React learning project exploring components, state, and</text><text x="30" y="120" font-size="14" font-weight="400" fill="#88AB96">typed UI patterns.</text>
+  <!-- Bottom bar -->
+  <rect x="30" y="170" width="12" height="12" rx="3" fill="#5CF28D"/>
+  <text x="49" y="181" font-size="13" font-weight="700" fill="#F0FAF3">TypeScript</text>
+  <rect x="556" y="164" width="44" height="26" rx="6" fill="#112419" stroke="#1B3325" stroke-width="1"/>
+<text x="578" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5CF28D">UI</text><rect x="450" y="164" width="98" height="26" rx="6" fill="#112419" stroke="#1B3325" stroke-width="1"/>
+<text x="499" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5CF28D">TypeScript</text><rect x="382" y="164" width="60" height="26" rx="6" fill="#112419" stroke="#1B3325" stroke-width="1"/>
+<text x="412" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5CF28D">React</text>
+</g>
+
+</svg>

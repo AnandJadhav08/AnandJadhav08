@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="220" viewBox="0 0 630 220" role="img" aria-label="employee_manager — Employee management application built with Python and MongoDB Atlas.">
+<title>employee_manager — Employee management application built with Python and MongoDB Atlas.</title>
+<style>
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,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) format('woff2');}
+
+*{box-sizing:border-box}
+text{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
+.sq{transform-box:fill-box;transform-origin:center}
+
+.p-card{opacity:1;transform:translateY(0);animation:pCard 12s cubic-bezier(.22,1,.36,1) infinite;animation-delay:0.25s}
+@keyframes pCard{
+  0%,68%{opacity:1;transform:translateY(0)}
+  75%,79%{opacity:.2;transform:translateY(6px)}
+  86%,100%{opacity:1;transform:translateY(0)}
+}
+.p-sq{opacity:1;transform:scale(1);animation:pSq 12s ease-in-out infinite}
+@keyframes pSq{
+  0%,62%{opacity:1;transform:scale(1)}
+  70%{opacity:.15;transform:scale(.4)}
+  80%,100%{opacity:1;transform:scale(1)}
+}
+.ps0{animation-delay:0.25s}
+.ps1{animation-delay:0.33s}
+.ps2{animation-delay:0.41s}
+.ps3{animation-delay:0.49s}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  .sweep{opacity:0 !important}
+}
+</style>
+
+<rect x="1" y="1" width="628" height="218" rx="16" fill="#09130D" stroke="#1B3325" stroke-width="2"/>
+<g class="p-card">
+  <rect x="26" y="22" width="34" height="34" rx="9" fill="#112218" stroke="#1B3325" stroke-width="1"/>
+  <g transform="translate(34 30) scale(0.7500)" fill="none" stroke="#5CF28D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></g>
+  <text x="72" y="45" font-size="18" font-weight="700" fill="#F0FAF3">employee_manager</text>
+  <rect class="sq p-sq ps0" x="534" y="30" width="8" height="8" rx="2" fill="#144827"/><rect class="sq p-sq ps1" x="547" y="30" width="8" height="8" rx="2" fill="#1A7A3E"/><rect class="sq p-sq ps2" x="560" y="30" width="8" height="8" rx="2" fill="#26B857"/><rect class="sq p-sq ps3" x="573" y="30" width="8" height="8" rx="2" fill="#5CF28D"/>
+  <!-- Corner arrow -->
+  <g transform="translate(588 25)" fill="none" stroke="#26B857" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="2" y1="14" x2="14" y2="2"/>
+    <polyline points="6 2 14 2 14 10"/>
+  </g>
+  <line x1="28" y1="68" x2="602" y2="68" stroke="#1B3325" stroke-width="1"/>
+  <text x="30" y="98" font-size="14" font-weight="400" fill="#88AB96">Employee management application built with Python and</text><text x="30" y="120" font-size="14" font-weight="400" fill="#88AB96">MongoDB Atlas.</text>
+  <!-- Bottom bar -->
+  <rect x="30" y="170" width="12" height="12" rx="3" fill="#2DD4BF"/>
+  <text x="49" y="181" font-size="13" font-weight="700" fill="#F0FAF3">Python</text>
+  <rect x="479.2" y="164" width="120.8" height="26" rx="6" fill="#112419" stroke="#1B3325" stroke-width="1"/>
+<text x="539.6" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5CF28D">MongoDB Atlas</text><rect x="403.6" y="164" width="67.6" height="26" rx="6" fill="#112419" stroke="#1B3325" stroke-width="1"/>
+<text x="437.4" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5CF28D">Python</text>
+</g>
+
+</svg>

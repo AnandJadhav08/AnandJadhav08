@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="220" viewBox="0 0 630 220" role="img" aria-label="DSA_Problems_Set — Collection of C++ solutions and practice for data structures and algorithms.">
+<title>DSA_Problems_Set — Collection of C++ solutions and practice for data structures and algorithms.</title>
+<style>
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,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) format('woff2');}
+
+*{box-sizing:border-box}
+text{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
+.sq{transform-box:fill-box;transform-origin:center}
+
+.p-card{opacity:1;transform:translateY(0);animation:pCard 12s cubic-bezier(.22,1,.36,1) infinite;animation-delay:0.50s}
+@keyframes pCard{
+  0%,68%{opacity:1;transform:translateY(0)}
+  75%,79%{opacity:.2;transform:translateY(6px)}
+  86%,100%{opacity:1;transform:translateY(0)}
+}
+.p-sq{opacity:1;transform:scale(1);animation:pSq 12s ease-in-out infinite}
+@keyframes pSq{
+  0%,62%{opacity:1;transform:scale(1)}
+  70%{opacity:.15;transform:scale(.4)}
+  80%,100%{opacity:1;transform:scale(1)}
+}
+.ps0{animation-delay:0.50s}
+.ps1{animation-delay:0.58s}
+.ps2{animation-delay:0.66s}
+.ps3{animation-delay:0.74s}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  .sweep{opacity:0 !important}
+}
+</style>
+
+<rect x="1" y="1" width="628" height="218" rx="16" fill="#09130D" stroke="#1B3325" stroke-width="2"/>
+<g class="p-card">
+  <rect x="26" y="22" width="34" height="34" rx="9" fill="#112218" stroke="#1B3325" stroke-width="1"/>
+  <g transform="translate(34 30) scale(0.7500)" fill="none" stroke="#5CF28D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></g>
+  <text x="72" y="45" font-size="18" font-weight="700" fill="#F0FAF3">DSA_Problems_Set</text>
+  <rect class="sq p-sq ps0" x="534" y="30" width="8" height="8" rx="2" fill="#144827"/><rect class="sq p-sq ps1" x="547" y="30" width="8" height="8" rx="2" fill="#1A7A3E"/><rect class="sq p-sq ps2" x="560" y="30" width="8" height="8" rx="2" fill="#26B857"/><rect class="sq p-sq ps3" x="573" y="30" width="8" height="8" rx="2" fill="#5CF28D"/>
+  <!-- Corner arrow -->
+  <g transform="translate(588 25)" fill="none" stroke="#26B857" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="2" y1="14" x2="14" y2="2"/>
+    <polyline points="6 2 14 2 14 10"/>
+  </g>
+  <line x1="28" y1="68" x2="602" y2="68" stroke="#1B3325" stroke-width="1"/>
+  <text x="30" y="98" font-size="14" font-weight="400" fill="#88AB96">Collection of C++ solutions and practice for data</text><text x="30" y="120" font-size="14" font-weight="400" fill="#88AB96">structures and algorithms.</text>
+  <!-- Bottom bar -->
+  <rect x="30" y="170" width="12" height="12" rx="3" fill="#34D399"/>
+  <text x="49" y="181" font-size="13" font-weight="700" fill="#F0FAF3">C++</text>
+  <rect x="555.2" y="164" width="44.8" height="26" rx="6" fill="#112419" stroke="#1B3325" stroke-width="1"/>
+<text x="577.6" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5CF28D">DSA</text><rect x="502.4" y="164" width="44.8" height="26" rx="6" fill="#112419" stroke="#1B3325" stroke-width="1"/>
+<text x="524.8" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5CF28D">C++</text>
+</g>
+
+</svg>

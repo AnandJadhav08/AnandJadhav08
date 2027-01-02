@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="76" viewBox="0 0 300 76" role="img" aria-label="Repositories">
+<title>Repositories</title>
+<style>
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAASkABAAAAAACQgAAARLAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAXBEICoYQhQ8LHAABNgIkAzQEIAWERgcgDAcbUwdRlFDOK8i+SuDmwNZBDaEYIwhUUiMCkdgydZW1i6oSO/XtrPku+O9b+7yvembO/OoFRAcKJSQKWEVG6LBlsrHIntFGAbmFA7tsAvkoBZvLHvWwWqiUix4qXT4BcM37XAVYNY4TMGlAjwueTmQANqDq/7L+wv0PsA478v//e6f/1rYA58NEooyjOfVxe1rbAopsDtuDC8NPnSwMVBrddjNEvTFK4KUQKAIAJpBAUhnJORFwTRa1bU2OAPRKAEsCCLgROu0D0zEZ0ijBMNDOZ8fo/1pyFwxSVk4WoBcIQQJAfk7GiARJuK79LinsaesAWJaM1xl4wTSAocCVlL84twbgIW0a0fzia4SPhtpoe317B9a3j0CbLiI5A1XaQZf2ezrTaAM2X5BCWylSpVMgFpQBgIABlNpdsBOAvQEwEECVDgJVOs0ASuRMpo0PKqui8Zcqp6z2DXfBOaedcDyBWDR5cA1AMYCG7BT4ARoD1AGqAADG/qAcsugpBFQrNLhXlNSV1AxXFsU07nnzhp2vZ9b3b+i3EPe80q6X7ptOfnkr7Xr3rs9DkZ0vYMyjxvj69Ub9rd3PYW1JMbiKLTJRt3OCa82ej5KyebGr00gc7upTktq++636fTXEJ1AifWn2LoNty22Jp27FiAfadX9sTVmvYTn1rPbTtx3G3WTnrdHVN8j04t1vFVzRI8j0cGeMhOVPvnN078kj3sL+N44f/6w5oXxDZ7EUv5znn96LjeLO54Qv+YJXwhwwCqa0ULKhPamVbKSFJmOqdM+knyzbKaYp8ruGTDsDE4ZlaUIk2iOd+tnGUfugv1ddefKwBvTclBJM9OiO6yQbKTaZUcTWniBQW4HXWOK4EOVxm8LjghY4Hv/YmV1887Pprv5kdeOKhrHm5UsMYj/9m6WOgze3pjhhwUlBmMOO8E/yI7BGamVX3FGPNK4oWkQoh1aEWQ7XKozAdK5eJQtMK3vm/pMYrI8rS/tv6/tWB8NWmzMdQEmJorfDsIf4CE+il5YX54OmPmQo4bB7CpEcZNyRsHP0SvXKrb23PlY/jgr4V6u6oD/611vt1/vR26xPJ8gUNYuJkwCWA5uHCuuUNmCL5PCnLcvWR8b/94bwHeDTy/Onwfofn/8Zt2JHwzzIGADhRdrsNMB6oQrieovDdRCT4AATzaGtghPWQA/0XwLgIwLFDpG7SrbdZoGBaDeB4gJwVxRImvxGpsRbFIy7iRJDSijVICDMDKCJCIq0oIxcDSqliJOhjH6wQlkRosSqAVGQlaRTVrAlDJWVltFgg2rQqUFkldQ5lZWUMfmg0poKEDUhqJq67NCnMHhYeLi4y60YLg6jXdBW5Gx05IfnV0o/MFuvrGKH2hP9GDycAGMEGoCWcWXsUUv8OajkUqzVhP6MstokA2VLuTe4ok6GjS0tO/i5pk0sSWVF7AMqZT/XTtXBlW4pPIDE3tTSluwD) format('woff2');}
+
+*{box-sizing:border-box}
+text{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
+.sq{transform-box:fill-box;transform-origin:center}
+
+.lk-dot{opacity:1;transform:scale(1);animation:lkDot 10s ease-in-out infinite;animation-delay:0.32s}
+@keyframes lkDot{
+  0%,66%{opacity:1;transform:scale(1)}
+  74%{opacity:.2;transform:scale(.45)}
+  82%{opacity:1;transform:scale(1.18)}
+  88%,100%{opacity:1;transform:scale(1)}
+}
+
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  .sweep{opacity:0 !important}
+}
+</style>
+
+<rect x="1" y="1" width="298" height="74" rx="14" fill="#09130D" stroke="#1B3325" stroke-width="2"/>
+<rect x="16" y="16" width="44" height="44" rx="10" fill="#112218" stroke="#1B3325" stroke-width="1"/>
+<g transform="translate(26 26) scale(1.0000)" fill="none" stroke="#5CF28D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></g>
+<text x="74" y="45" font-size="17" font-weight="700" fill="#F0FAF3">Repositories</text>
+<rect class="sq lk-dot" x="256" y="33" width="9" height="9" rx="2.5" fill="#1A7A3E"/>
+<rect class="sq lk-dot" x="270" y="33" width="9" height="9" rx="2.5" fill="#5CF28D"/>
+
+</svg>
