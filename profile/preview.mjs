@@ -82,25 +82,11 @@ function buildHtml(config) {
 </head>
 <body>
 <header>
-  <h1>${config.username} — Animated SVG Profile Preview</h1>
-  <div class="controls">
-    <button class="active" data-mode="both">Both</button>
-    <button data-mode="light">Light</button>
-    <button data-mode="dark">Dark</button>
-  </div>
+  <h1>${config.username} — Animated SVG Profile Preview (Dark)</h1>
 </header>
 <main class="grid">
-  ${renderStackHtml(config, "light")}
   ${renderStackHtml(config, "dark")}
 </main>
-<script>
-  const buttons = document.querySelectorAll('button[data-mode]');
-  buttons.forEach(btn => btn.addEventListener('click', () => {
-    buttons.forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
-    document.body.className = btn.dataset.mode === 'both' ? '' : 'only-' + btn.dataset.mode;
-  }));
-</script>
 </body>
 </html>`;
 }

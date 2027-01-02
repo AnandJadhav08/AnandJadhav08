@@ -1571,11 +1571,7 @@ ${barSvg}
 }
 
 function pictureTag(name, width, alt) {
-  return `<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="profile/cards/${name}-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="profile/cards/${name}-light.svg">
-  <img alt="${esc(alt)}" src="profile/cards/${name}-light.svg" width="${width}">
-</picture>`;
+  return `<img alt="${esc(alt)}" src="profile/cards/${name}-dark.svg" width="${width}">`;
 }
 
 function buildReadme(config) {
@@ -1662,7 +1658,7 @@ async function main() {
   await fs.mkdir(CARDS_DIR, { recursive: true });
 
   const outputs = [];
-  for (const mode of ["light", "dark"]) {
+  for (const mode of ["dark"]) {
     const theme = config.theme[mode];
     outputs.push([
       `header-${mode}.svg`,
