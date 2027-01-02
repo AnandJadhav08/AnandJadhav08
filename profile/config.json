@@ -1,0 +1,116 @@
+{
+  "username": "AnandJadhav08",
+  "shortName": "ANAND",
+  "role": "Software developer building clean web apps & Python tools",
+  "location": "India",
+  "photo": "profile/photo.jpg",
+  "photoCrop": {
+    "x": 0.14,
+    "y": 0.0,
+    "size": 0.82
+  },
+  "about": [
+    {
+      "message": "feat: building clean web apps with React & TypeScript",
+      "date": "2026-12-30"
+    },
+    {
+      "message": "feat: working on Python + MongoDB Atlas data-backed apps",
+      "date": "2026-12-23"
+    },
+    {
+      "message": "chore: practicing DSA & problem solving in C++",
+      "date": "2026-11-18"
+    },
+    {
+      "message": "init: shipped LearnReact, employee_manager & portfolio",
+      "date": "2026-10-01"
+    }
+  ],
+  "stack": [
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Python", "icon": "python" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Vercel", "icon": "vercel" }
+  ],
+  "projects": [
+    {
+      "name": "LearnReact",
+      "url": "https://github.com/AnandJadhav08/LearnReact",
+      "description": "React learning project exploring components, state, and typed UI patterns.",
+      "language": "TypeScript",
+      "tags": ["React", "TypeScript", "UI"]
+    },
+    {
+      "name": "employee_manager",
+      "url": "https://github.com/AnandJadhav08/employee_manager",
+      "description": "Employee management application built with Python and MongoDB Atlas.",
+      "language": "Python",
+      "tags": ["Python", "MongoDB Atlas"]
+    },
+    {
+      "name": "DSA_Problems_Set",
+      "url": "https://github.com/AnandJadhav08/DSA_Problems_Set",
+      "description": "Collection of C++ solutions and practice for data structures and algorithms.",
+      "language": "C++",
+      "tags": ["C++", "DSA"]
+    },
+    {
+      "name": "Developer Portfolio",
+      "url": "https://anandjadhav-portfolio.vercel.app/",
+      "description": "Personal site showcasing projects, skills, and more ways to connect.",
+      "language": "TypeScript",
+      "tags": ["Portfolio", "Live", "Vercel"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/AnandJadhav08",
+      "icon": "github"
+    },
+    {
+      "label": "Portfolio",
+      "url": "https://anandjadhav-portfolio.vercel.app/",
+      "icon": "vercel"
+    },
+    {
+      "label": "Repositories",
+      "url": "https://github.com/AnandJadhav08?tab=repositories",
+      "icon": "code"
+    },
+    {
+      "label": "Stars",
+      "url": "https://github.com/AnandJadhav08?tab=stars",
+      "icon": "star"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#F3FAF5",
+      "border": "#CFE5D6",
+      "text": "#0B2014",
+      "muted": "#4E6E5B",
+      "accent": "#1EA84C",
+      "accentStrong": "#0F7A34",
+      "squares": ["#E2EFE6", "#B4E6C1", "#5ED382", "#1EA84C", "#0B662B"],
+      "portrait": ["#E2EFE6", "#D3F0DB", "#A7E2B8", "#6CD18C", "#36B862", "#1C8F44", "#10632D", "#073A19"],
+      "languages": ["#0B662B", "#1EA84C", "#43C66E", "#7AD999", "#0F766E", "#2FA89B", "#6F9B82", "#A4C7B2"]
+    },
+    "dark": {
+      "card": "#09130D",
+      "border": "#1B3325",
+      "text": "#F0FAF3",
+      "muted": "#88AB96",
+      "accent": "#26B857",
+      "accentStrong": "#5CF28D",
+      "squares": ["#112218", "#144827", "#1A7A3E", "#26B857", "#5CF28D"],
+      "portrait": ["#112218", "#143822", "#185430", "#1F7941", "#28A656", "#44CE74", "#76E69D", "#B2F8C9"],
+      "languages": ["#5CF28D", "#26B857", "#1A8A45", "#145E30", "#2DD4BF", "#0D9488", "#88AB96", "#4E6E5B"]
+    }
+  }
+}
