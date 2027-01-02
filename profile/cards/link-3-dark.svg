@@ -21,11 +21,11 @@ text{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
 }
 </style>
 
-<rect x="1" y="1" width="298" height="74" rx="14" fill="#09130D" stroke="#1B3325" stroke-width="2"/>
-<rect x="16" y="16" width="44" height="44" rx="10" fill="#112218" stroke="#1B3325" stroke-width="1"/>
-<g transform="translate(26 26) scale(1.0000)" fill="none" stroke="#5CF28D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></g>
-<text x="74" y="45" font-size="17" font-weight="700" fill="#F0FAF3">Repositories</text>
-<rect class="sq lk-dot" x="256" y="33" width="9" height="9" rx="2.5" fill="#1A7A3E"/>
-<rect class="sq lk-dot" x="270" y="33" width="9" height="9" rx="2.5" fill="#5CF28D"/>
+<rect x="1" y="1" width="298" height="74" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+<rect x="16" y="16" width="44" height="44" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+<g transform="translate(26 26) scale(1.0000)" fill="none" stroke="#E6EDF3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></g>
+<text x="74" y="45" font-size="17" font-weight="700" fill="#E6EDF3">Repositories</text>
+<rect class="sq lk-dot" x="256" y="33" width="9" height="9" rx="2.5" fill="#30363D"/>
+<rect class="sq lk-dot" x="270" y="33" width="9" height="9" rx="2.5" fill="#3FB950"/>
 
 </svg>

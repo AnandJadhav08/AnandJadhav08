@@ -23,10 +23,10 @@ text{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
 }
 </style>
 
-<rect x="1" y="1" width="1278" height="70" rx="16" fill="#09130D" stroke="#1B3325" stroke-width="2"/>
-<rect x="34" y="29" width="14" height="14" rx="3.5" fill="#26B857"/>
-<text x="58" y="42" font-size="16" font-weight="700" fill="#F0FAF3">PROJECTS</text>
-<rect class="sq ph-sq ph0" x="170" y="30" width="11" height="11" rx="2.5" fill="#144827"/><rect class="sq ph-sq ph1" x="186" y="30" width="11" height="11" rx="2.5" fill="#1A7A3E"/><rect class="sq ph-sq ph2" x="202" y="30" width="11" height="11" rx="2.5" fill="#26B857"/><rect class="sq ph-sq ph3" x="218" y="30" width="11" height="11" rx="2.5" fill="#5CF28D"/><rect class="sq ph-sq ph4" x="234" y="30" width="11" height="11" rx="2.5" fill="#144827"/><rect class="sq ph-sq ph5" x="250" y="30" width="11" height="11" rx="2.5" fill="#1A7A3E"/><rect class="sq ph-sq ph6" x="266" y="30" width="11" height="11" rx="2.5" fill="#26B857"/><rect class="sq ph-sq ph7" x="282" y="30" width="11" height="11" rx="2.5" fill="#5CF28D"/><rect class="sq ph-sq ph8" x="298" y="30" width="11" height="11" rx="2.5" fill="#144827"/><rect class="sq ph-sq ph9" x="314" y="30" width="11" height="11" rx="2.5" fill="#1A7A3E"/><rect class="sq ph-sq ph10" x="330" y="30" width="11" height="11" rx="2.5" fill="#26B857"/><rect class="sq ph-sq ph11" x="346" y="30" width="11" height="11" rx="2.5" fill="#5CF28D"/>
-<text x="1246" y="41" text-anchor="end" font-size="13" font-weight="400" fill="#88AB96">4 featured</text>
+<rect x="1" y="1" width="1278" height="70" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+<rect x="34" y="29" width="14" height="14" rx="3.5" fill="#3FB950"/>
+<text x="58" y="42" font-size="16" font-weight="700" fill="#E6EDF3">PROJECTS</text>
+<rect class="sq ph-sq ph0" x="170" y="30" width="11" height="11" rx="2.5" fill="#0E4429"/><rect class="sq ph-sq ph1" x="186" y="30" width="11" height="11" rx="2.5" fill="#006D32"/><rect class="sq ph-sq ph2" x="202" y="30" width="11" height="11" rx="2.5" fill="#26A641"/><rect class="sq ph-sq ph3" x="218" y="30" width="11" height="11" rx="2.5" fill="#39D353"/><rect class="sq ph-sq ph4" x="234" y="30" width="11" height="11" rx="2.5" fill="#0E4429"/><rect class="sq ph-sq ph5" x="250" y="30" width="11" height="11" rx="2.5" fill="#006D32"/><rect class="sq ph-sq ph6" x="266" y="30" width="11" height="11" rx="2.5" fill="#26A641"/><rect class="sq ph-sq ph7" x="282" y="30" width="11" height="11" rx="2.5" fill="#39D353"/><rect class="sq ph-sq ph8" x="298" y="30" width="11" height="11" rx="2.5" fill="#0E4429"/><rect class="sq ph-sq ph9" x="314" y="30" width="11" height="11" rx="2.5" fill="#006D32"/><rect class="sq ph-sq ph10" x="330" y="30" width="11" height="11" rx="2.5" fill="#26A641"/><rect class="sq ph-sq ph11" x="346" y="30" width="11" height="11" rx="2.5" fill="#39D353"/>
+<text x="1246" y="41" text-anchor="end" font-size="13" font-weight="400" fill="#8B949E">4 featured</text>
 
 </svg>

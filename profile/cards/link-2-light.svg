@@ -21,11 +21,11 @@ text{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
 }
 </style>
 
-<rect x="1" y="1" width="298" height="74" rx="14" fill="#F3FAF5" stroke="#CFE5D6" stroke-width="2"/>
-<rect x="16" y="16" width="44" height="44" rx="10" fill="#E2EFE6" stroke="#CFE5D6" stroke-width="1"/>
-<g transform="translate(26 26) scale(1.0000)"><path d="m12 1.608 12 20.784H0Z" fill="#0B662B"/></g>
-<text x="74" y="45" font-size="17" font-weight="700" fill="#0B2014">Portfolio</text>
-<rect class="sq lk-dot" x="256" y="33" width="9" height="9" rx="2.5" fill="#5ED382"/>
-<rect class="sq lk-dot" x="270" y="33" width="9" height="9" rx="2.5" fill="#0F7A34"/>
+<rect x="1" y="1" width="298" height="74" rx="14" fill="#FFFFFF" stroke="#D8DEE4" stroke-width="2"/>
+<rect x="16" y="16" width="44" height="44" rx="10" fill="#F6F8FA" stroke="#D8DEE4" stroke-width="1"/>
+<g transform="translate(26 26) scale(1.0000)"><path d="m12 1.608 12 20.784H0Z" fill="#1F2328"/></g>
+<text x="74" y="45" font-size="17" font-weight="700" fill="#1F2328">Portfolio</text>
+<rect class="sq lk-dot" x="256" y="33" width="9" height="9" rx="2.5" fill="#D8DEE4"/>
+<rect class="sq lk-dot" x="270" y="33" width="9" height="9" rx="2.5" fill="#1A7F37"/>
 
 </svg>

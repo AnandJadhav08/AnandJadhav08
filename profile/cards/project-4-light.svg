@@ -31,26 +31,26 @@ text{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
 }
 </style>
 
-<rect x="1" y="1" width="628" height="218" rx="16" fill="#F3FAF5" stroke="#CFE5D6" stroke-width="2"/>
+<rect x="1" y="1" width="628" height="218" rx="16" fill="#FFFFFF" stroke="#D8DEE4" stroke-width="2"/>
 <g class="p-card">
-  <rect x="26" y="22" width="34" height="34" rx="9" fill="#E2EFE6" stroke="#CFE5D6" stroke-width="1"/>
-  <g transform="translate(34 30) scale(0.7500)" fill="none" stroke="#0B662B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></g>
-  <text x="72" y="45" font-size="18" font-weight="700" fill="#0B2014">Developer Portfolio</text>
-  <rect class="sq p-sq ps0" x="534" y="30" width="8" height="8" rx="2" fill="#B4E6C1"/><rect class="sq p-sq ps1" x="547" y="30" width="8" height="8" rx="2" fill="#5ED382"/><rect class="sq p-sq ps2" x="560" y="30" width="8" height="8" rx="2" fill="#1EA84C"/><rect class="sq p-sq ps3" x="573" y="30" width="8" height="8" rx="2" fill="#0B662B"/>
+  <rect x="26" y="22" width="34" height="34" rx="9" fill="#F6F8FA" stroke="#D8DEE4" stroke-width="1"/>
+  <g transform="translate(34 30) scale(0.7500)" fill="none" stroke="#656D76" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></g>
+  <text x="72" y="45" font-size="18" font-weight="700" fill="#1F2328">Developer Portfolio</text>
+  <rect class="sq p-sq ps0" x="534" y="30" width="8" height="8" rx="2" fill="#9BE9A8"/><rect class="sq p-sq ps1" x="547" y="30" width="8" height="8" rx="2" fill="#40C463"/><rect class="sq p-sq ps2" x="560" y="30" width="8" height="8" rx="2" fill="#30A14E"/><rect class="sq p-sq ps3" x="573" y="30" width="8" height="8" rx="2" fill="#216E39"/>
   <!-- Corner arrow -->
-  <g transform="translate(588 25)" fill="none" stroke="#1EA84C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(588 25)" fill="none" stroke="#656D76" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <line x1="2" y1="14" x2="14" y2="2"/>
     <polyline points="6 2 14 2 14 10"/>
   </g>
-  <line x1="28" y1="68" x2="602" y2="68" stroke="#CFE5D6" stroke-width="1"/>
-  <text x="30" y="98" font-size="14" font-weight="400" fill="#4E6E5B">Personal site showcasing projects, skills, and more ways</text><text x="30" y="120" font-size="14" font-weight="400" fill="#4E6E5B">to connect.</text>
+  <line x1="28" y1="68" x2="602" y2="68" stroke="#D8DEE4" stroke-width="1"/>
+  <text x="30" y="98" font-size="14" font-weight="400" fill="#656D76">Personal site showcasing projects, skills, and more ways</text><text x="30" y="120" font-size="14" font-weight="400" fill="#656D76">to connect.</text>
   <!-- Bottom bar -->
-  <rect x="30" y="170" width="12" height="12" rx="3" fill="#0F7A34"/>
-  <text x="49" y="181" font-size="13" font-weight="700" fill="#0B2014">TypeScript</text>
-  <rect x="532.4" y="164" width="67.6" height="26" rx="6" fill="#E5F3EA" stroke="#CFE5D6" stroke-width="1"/>
-<text x="566.2" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="#0F7A34">Vercel</text><rect x="472" y="164" width="52.4" height="26" rx="6" fill="#E5F3EA" stroke="#CFE5D6" stroke-width="1"/>
-<text x="498.2" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="#0F7A34">Live</text><rect x="373.6" y="164" width="90.4" height="26" rx="6" fill="#E5F3EA" stroke="#CFE5D6" stroke-width="1"/>
-<text x="418.8" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="#0F7A34">Portfolio</text>
+  <rect x="30" y="170" width="12" height="12" rx="3" fill="#3178C6"/>
+  <text x="49" y="181" font-size="13" font-weight="700" fill="#1F2328">TypeScript</text>
+  <rect x="532.4" y="164" width="67.6" height="26" rx="6" fill="#F6F8FA" stroke="#D8DEE4" stroke-width="1"/>
+<text x="566.2" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="#656D76">Vercel</text><rect x="472" y="164" width="52.4" height="26" rx="6" fill="#F6F8FA" stroke="#D8DEE4" stroke-width="1"/>
+<text x="498.2" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="#656D76">Live</text><rect x="373.6" y="164" width="90.4" height="26" rx="6" fill="#F6F8FA" stroke="#D8DEE4" stroke-width="1"/>
+<text x="418.8" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="#656D76">Portfolio</text>
 </g>
 
 </svg>

@@ -138,16 +138,67 @@ function findIcon(slugOrName) {
   const exportName = "si" + normalized.charAt(0).toUpperCase() + normalized.slice(1);
   const si = simpleIcons[exportName];
   if (si && si.path) {
-    return { type: "fill", path: si.path, title: si.title };
+    return { type: "fill", path: si.path, title: si.title, hex: si.hex, slug: si.slug };
   }
 
   for (const val of Object.values(simpleIcons)) {
     if (val && typeof val === "object" && val.slug === normalized && val.path) {
-      return { type: "fill", path: val.path, title: val.title };
+      return { type: "fill", path: val.path, title: val.title, hex: val.hex, slug: val.slug };
     }
   }
 
   return FALLBACK_ICONS.code;
+}
+
+function hexLuminance(hex) {
+  const clean = String(hex || "").replace("#", "");
+  if (clean.length !== 6) return 0.5;
+  const r = parseInt(clean.slice(0, 2), 16) / 255;
+  const g = parseInt(clean.slice(2, 4), 16) / 255;
+  const b = parseInt(clean.slice(4, 6), 16) / 255;
+  const toLin = (c) => (c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4));
+  return 0.2126 * toLin(r) + 0.7152 * toLin(g) + 0.0722 * toLin(b);
+}
+
+function resolveBrandIconColor(icon, mode, t) {
+  if (!icon || !icon.hex) return t.text;
+  const overrides = {
+    cplusplus: { light: "#00599C", dark: "#58A6FF" },
+    python: { light: "#3776AB", dark: "#5EA1E6" },
+    typescript: { light: "#3178C6", dark: "#4D9BF0" },
+    javascript: { light: "#B89B00", dark: "#F1E05A" },
+    react: { light: "#087EA4", dark: "#61DAFB" },
+    mongodb: { light: "#13AA52", dark: "#47A248" },
+    git: { light: "#E24329", dark: "#F06047" },
+    github: { light: t.text, dark: t.text },
+    vercel: { light: t.text, dark: t.text },
+  };
+  if (icon.slug && overrides[icon.slug]) {
+    return overrides[icon.slug][mode];
+  }
+  const lum = hexLuminance(icon.hex);
+  if (mode === "dark" && lum < 0.14) return t.text;
+  if (mode === "light" && lum > 0.72) return t.text;
+  return `#${icon.hex}`;
+}
+
+const LANG_COLORS = {
+  TypeScript: { light: "#3178C6", dark: "#4D9BF0" },
+  JavaScript: { light: "#C6A000", dark: "#F1E05A" },
+  Python: { light: "#C69026", dark: "#E3B341" },
+  "C++": { light: "#E1436F", dark: "#FF6B97" },
+  C: { light: "#555555", dark: "#9DA7B3" },
+  CSS: { light: "#6E40C9", dark: "#A371F7" },
+  HTML: { light: "#E34C26", dark: "#FF7B54" },
+  Go: { light: "#00ADD8", dark: "#4CCAE8" },
+  Rust: { light: "#CE412B", dark: "#F08060" },
+  Java: { light: "#B07219", dark: "#D89A42" },
+  Other: { light: "#6E7781", dark: "#8B949E" },
+};
+
+function getLangColor(name, idx, mode, t) {
+  if (LANG_COLORS[name]) return LANG_COLORS[name][mode];
+  return t.languages[idx % t.languages.length];
 }
 
 function renderIconSvg(icon, x, y, size, color) {
@@ -521,8 +572,8 @@ function sampleBadge(x, y, t) {
   return {
     text: "Sample data",
     svg: `<g>
-  <rect x="${x - 14}" y="${y}" width="98" height="22" rx="6" fill="${t.squares[0]}" stroke="${t.border}" stroke-width="1"/>
-  <rect x="${x - 4}" y="${y + 8}" width="6" height="6" rx="1.5" fill="${t.accent}"/>
+  <rect x="${x - 14}" y="${y}" width="98" height="22" rx="6" fill="${t.surface || t.squares[0]}" stroke="${t.border}" stroke-width="1"/>
+  <rect x="${x - 4}" y="${y + 8}" width="6" height="6" rx="1.5" fill="${t.muted}"/>
   <text x="${x + 8}" y="${y + 15}" font-size="10.5" font-weight="400" fill="${t.muted}">Sample data</text>
 </g>`,
   };
@@ -589,6 +640,7 @@ async function renderHeader({ config, theme, mode, portraitGrid, embedFont }) {
   let bgGridRects = "";
   let nameGridRects = "";
   let sweepCols = "";
+  const neutralGridDots = mode === "dark" ? ["#21262D", "#262C34", "#2E353E"] : ["#E8ECEF", "#DFE5EA", "#D2DAE0"];
 
   const nameMask = Array.from({ length: totalRows }, () => Array(totalCols).fill(false));
   for (let i = 0; i < nameChars.length; i++) {
@@ -609,13 +661,12 @@ async function renderHeader({ config, theme, mode, portraitGrid, embedFont }) {
       const x = fmt(gStartX + c * step);
       const y = fmt(gStartY + r * step);
       const rnd = rng();
-      const bgLevel = rnd < 0.42 ? 0 : rnd < 0.72 ? 1 : 2;
-      bgGridRects += `<rect x="${x}" y="${y}" width="${fmt(sqSize)}" height="${fmt(sqSize)}" rx="2.8" fill="${t.squares[bgLevel]}" opacity="${bgLevel === 0 ? "0.7" : "0.62"}"/>`;
+      const bgLevel = rnd < 0.5 ? 0 : rnd < 0.8 ? 1 : 2;
+      bgGridRects += `<rect x="${x}" y="${y}" width="${fmt(sqSize)}" height="${fmt(sqSize)}" rx="2.8" fill="${neutralGridDots[bgLevel]}" opacity="${bgLevel === 0 ? "0.75" : "0.9"}"/>`;
 
       if (nameMask[r][c]) {
         const dIdx = Math.min(19, Math.floor((c / Math.max(1, totalCols - 1)) * 18));
-        const fill = r % 2 === 0 ? t.accentStrong : t.squares[4];
-        const useFill = mode === "dark" ? (r <= 2 ? t.accentStrong : t.accent) : fill;
+        const useFill = mode === "dark" ? (r <= 2 ? t.accentStrong : t.accent) : (r <= 2 ? t.accent : t.accentStrong);
         nameGridRects += `<rect class="sq n-pop nd${dIdx}" x="${x}" y="${y}" width="${fmt(sqSize)}" height="${fmt(sqSize)}" rx="2.8" fill="${useFill}"/>`;
         sweepCols += `<rect x="${x}" y="${y}" width="${fmt(sqSize)}" height="${fmt(sqSize)}" rx="2.8"/>`;
       }
@@ -664,15 +715,15 @@ ${delayCss}
     .join("");
   const metaY = roleYStart + roleLines.length * 27 + (roleLines.length === 1 ? 18 : 14);
 
-  const pinIcon = renderIconSvg(findIcon("pin"), 432, metaY - 14, 16, t.accent);
+  const pinIcon = renderIconSvg(findIcon("pin"), 432, metaY - 14, 16, t.muted);
 
   const body = `
 <defs>
   <clipPath id="name-clip">${sweepCols}</clipPath>
   <linearGradient id="sweep-grad" x1="0" y1="0" x2="1" y2="0">
-    <stop offset="0%" stop-color="${mode === "dark" ? "#FFFFFF" : "#F3FAF5"}" stop-opacity="0"/>
-    <stop offset="50%" stop-color="${mode === "dark" ? "#FFFFFF" : "#E8FFF0"}" stop-opacity="0.9"/>
-    <stop offset="100%" stop-color="${mode === "dark" ? "#FFFFFF" : "#F3FAF5"}" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+    <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.85"/>
+    <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
   </linearGradient>
 </defs>
 ${cardFrame(W, H, t)}
@@ -686,7 +737,7 @@ ${portraitRects}
 <text x="450" y="63" font-size="14" font-weight="400" fill="${t.muted}">${esc(promptLine)}</text>
 <rect class="blink" x="${458 + promptLine.length * 8.45}" y="52" width="8" height="13" rx="1.5" fill="${t.accent}"/>
 <!-- Name pixel grid -->
-<rect x="432" y="84" width="796" height="190" rx="12" fill="${mode === "dark" ? "#060D09" : "#EAF4ED"}" stroke="${t.border}" stroke-width="1"/>
+<rect x="432" y="84" width="796" height="190" rx="12" fill="${t.surface}" stroke="${t.border}" stroke-width="1"/>
 ${bgGridRects}
 ${nameGridRects}
 <g clip-path="url(#name-clip)">
@@ -757,7 +808,7 @@ async function renderAbout({ config, theme, mode, embedFont }) {
   }
   <text x="${hashX}" y="${cy + 5}" font-size="14" font-weight="700" fill="${isHead ? t.accentStrong : t.accent}">${esc(hash)}</text>
   ${isHead
-    ? `<rect x="164" y="${cy - 12}" width="124" height="24" rx="6" fill="${t.squares[mode === "dark" ? 1 : 0]}" stroke="${t.accent}" stroke-width="1"/>
+    ? `<rect x="164" y="${cy - 12}" width="124" height="24" rx="6" fill="${mode === "dark" ? "#112818" : "#DAFBE1"}" stroke="${t.accent}" stroke-width="1"/>
        <text x="226" y="${cy + 4.5}" text-anchor="middle" font-size="12" font-weight="700" fill="${t.accentStrong}">${esc(headLabel)}</text>`
     : ""
   }
@@ -786,12 +837,12 @@ ${rowDelayCss}
   const body = `
 ${cardFrame(W, H, t)}
 <!-- Header bar -->
-<rect x="44" y="25" width="10" height="10" rx="2.5" fill="${t.squares[4]}"/>
-<rect x="59" y="25" width="10" height="10" rx="2.5" fill="${t.squares[2]}"/>
-<rect x="74" y="25" width="10" height="10" rx="2.5" fill="${t.squares[1]}"/>
+<rect x="44" y="25" width="10" height="10" rx="2.5" fill="${t.muted}" opacity="0.8"/>
+<rect x="59" y="25" width="10" height="10" rx="2.5" fill="${t.muted}" opacity="0.5"/>
+<rect x="74" y="25" width="10" height="10" rx="2.5" fill="${t.muted}" opacity="0.3"/>
 <text x="102" y="35" font-size="14" font-weight="400" fill="${t.muted}">${esc(cmdTitle)}</text>
-<rect x="${W - 118}" y="19" width="74" height="24" rx="6" fill="${t.squares[0]}" stroke="${t.border}" stroke-width="1"/>
-<text x="${W - 81}" y="35" text-anchor="middle" font-size="11" font-weight="700" fill="${t.accentStrong}">${esc(badge)}</text>
+<rect x="${W - 118}" y="19" width="74" height="24" rx="6" fill="${t.surface}" stroke="${t.border}" stroke-width="1"/>
+<text x="${W - 81}" y="35" text-anchor="middle" font-size="11" font-weight="700" fill="${t.muted}">${esc(badge)}</text>
 <line x1="2" y1="${headerH - 4}" x2="${W - 2}" y2="${headerH - 4}" stroke="${t.border}" stroke-width="1.5"/>
 <!-- Branch graph -->
 <line class="branch-line" x1="${branchX}" y1="${firstY}" x2="${branchX}" y2="${lastY}" stroke="${t.accent}" stroke-width="3" stroke-linecap="round"/>
@@ -838,12 +889,12 @@ async function renderStack({ config, theme, mode, embedFont }) {
     const iconBoxSize = 54;
     const iconBoxX = x + (tileW - iconBoxSize) / 2;
     const iconBoxY = y + 26;
-    const iconColor = mode === "dark" ? t.accentStrong : t.squares[4];
+    const iconColor = resolveBrandIconColor(icon, mode, t);
 
     delayCss += `.tl${i}{animation-delay:${(i * 0.08).toFixed(2)}s}`;
     tilesSvg += `<g class="sq tile tl${i}">
-  <rect x="${fmt(x)}" y="${fmt(y)}" width="${fmt(tileW)}" height="${fmt(tileW)}" rx="14" fill="${mode === "dark" ? "#0E1C14" : "#EBF6EF"}" stroke="${t.border}" stroke-width="1.5"/>
-  <rect x="${fmt(x + tileW - 16)}" y="${fmt(y + 10)}" width="6" height="6" rx="1.5" fill="${t.squares[(i % 3) + 2]}"/>
+  <rect x="${fmt(x)}" y="${fmt(y)}" width="${fmt(tileW)}" height="${fmt(tileW)}" rx="14" fill="${t.surface}" stroke="${t.border}" stroke-width="1.5"/>
+  <rect x="${fmt(x + tileW - 16)}" y="${fmt(y + 10)}" width="6" height="6" rx="1.5" fill="${t.border}"/>
   <rect x="${fmt(iconBoxX)}" y="${fmt(iconBoxY)}" width="${iconBoxSize}" height="${iconBoxSize}" rx="12" fill="${t.card}" stroke="${t.border}" stroke-width="1"/>
   ${renderIconSvg(icon, iconBoxX + 12, iconBoxY + 12, 30, iconColor)}
   <text x="${fmt(x + tileW / 2)}" y="${fmt(y + tileW - 22)}" text-anchor="middle" font-size="13" font-weight="700" fill="${t.text}">${esc(tool.name)}</text>
@@ -987,7 +1038,7 @@ ${towersSvg}
 }
 
 // 5. LANGUAGES CARD (630 x 360 — half width, 10x10 grid = 1% per square)
-async function renderLanguages({ data, isSample, theme, embedFont }) {
+async function renderLanguages({ data, isSample, theme, mode, embedFont }) {
   const W = 630;
   const H = 360;
   const t = theme;
@@ -1003,10 +1054,9 @@ async function renderLanguages({ data, isSample, theme, embedFont }) {
   ].join("");
   const fontCss = await embedFont(allText, [400, 700]);
 
-  const palette = t.languages;
   const cells = [];
   slices.forEach((slice, idx) => {
-    const color = palette[idx % palette.length];
+    const color = getLangColor(slice.name, idx, mode, t);
     for (let k = 0; k < slice.pct; k++) {
       cells.push(color);
     }
@@ -1040,8 +1090,7 @@ async function renderLanguages({ data, isSample, theme, embedFont }) {
   let legendSvg = "";
   slices.forEach((slice, idx) => {
     const y = legY + idx * rowStep;
-    const color = palette[idx % palette.length];
-    const barW = Math.max(4, Math.round((slice.pct / 100) * 140));
+    const color = getLangColor(slice.name, idx, mode, t);
     legendSvg += `<g>
   <rect x="${legX}" y="${fmt(y)}" width="14" height="14" rx="3.5" fill="${color}"/>
   <text x="${legX + 24}" y="${fmt(y + 12)}" font-size="13" font-weight="700" fill="${t.text}">${esc(slice.name)}</text>
@@ -1049,7 +1098,6 @@ async function renderLanguages({ data, isSample, theme, embedFont }) {
   <rect x="${legX + 24}" y="${fmt(y + 19)}" width="250" height="4" rx="2" fill="${t.squares[0]}"/>
   <rect x="${legX + 24}" y="${fmt(y + 19)}" width="${fmt((slice.pct / 100) * 250)}" height="4" rx="2" fill="${color}"/>
 </g>`;
-    void barW;
   });
 
   const styles = `
@@ -1215,8 +1263,8 @@ async function renderStreak({ data, isSample, theme, mode, embedFont }) {
   boxes.forEach((b, i) => {
     const by = 74 + i * 80;
     statsPanelSvg += `<g>
-  <rect x="${boxX}" y="${by}" width="${boxW}" height="68" rx="12" fill="${b.highlight ? (mode === "dark" ? "#11291B" : "#E5F5EB") : (mode === "dark" ? "#0D1A12" : "#EDF7F0")}" stroke="${b.highlight ? t.accent : t.border}" stroke-width="${b.highlight ? "1.8" : "1.2"}"/>
-  <rect x="${boxX + 16}" y="${by + 18}" width="8" height="8" rx="2" fill="${b.highlight ? t.accentStrong : t.squares[3]}"/>
+  <rect x="${boxX}" y="${by}" width="${boxW}" height="68" rx="12" fill="${b.highlight ? (mode === "dark" ? "#0E2115" : "#EEFAF1") : t.surface}" stroke="${b.highlight ? t.accent : t.border}" stroke-width="${b.highlight ? "1.6" : "1.2"}"/>
+  <rect x="${boxX + 16}" y="${by + 18}" width="8" height="8" rx="2" fill="${b.highlight ? t.accentStrong : t.border}"/>
   <text x="${boxX + 32}" y="${by + 26}" font-size="12" font-weight="400" fill="${t.muted}">${esc(b.label)}</text>
   <text x="${boxX + 32}" y="${by + 52}" font-size="22" font-weight="700" fill="${b.highlight ? t.accentStrong : t.text}">${esc(b.value)}</text>
   <text x="${boxX + boxW - 16}" y="${by + 48}" text-anchor="end" font-size="11" font-weight="400" fill="${t.muted}">${esc(b.sub)}</text>
@@ -1341,23 +1389,17 @@ async function renderProjectCard({ project, index, theme, mode, embedFont }) {
   const allText = [project.name, descLines.join(" "), lang, ...tags].join("");
   const fontCss = await embedFont(allText, [400, 700]);
 
-  const langColorMap = {
-    TypeScript: mode === "dark" ? "#5CF28D" : "#0F7A34",
-    JavaScript: mode === "dark" ? "#86EFAC" : "#15803D",
-    Python: mode === "dark" ? "#2DD4BF" : "#0F766E",
-    "C++": mode === "dark" ? "#34D399" : "#047857",
-  };
-  const langDotColor = langColorMap[lang] || t.accent;
+  const langDotColor = getLangColor(lang, index, mode, t);
 
-  // Tags positioned right-aligned at bottom
+  // Tags positioned right-aligned at bottom (clean neutral pills)
   let tagsSvg = "";
   let cursorRight = W - 30;
   for (let i = tags.length - 1; i >= 0; i--) {
     const tag = tags[i];
     const tw = Math.max(44, tag.length * 7.6 + 22);
     const tx = cursorRight - tw;
-    tagsSvg += `<rect x="${fmt(tx)}" y="164" width="${fmt(tw)}" height="26" rx="6" fill="${mode === "dark" ? "#112419" : "#E5F3EA"}" stroke="${t.border}" stroke-width="1"/>
-<text x="${fmt(tx + tw / 2)}" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="${t.accentStrong}">${esc(tag)}</text>`;
+    tagsSvg += `<rect x="${fmt(tx)}" y="164" width="${fmt(tw)}" height="26" rx="6" fill="${t.surface}" stroke="${t.border}" stroke-width="1"/>
+<text x="${fmt(tx + tw / 2)}" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="${t.muted}">${esc(tag)}</text>`;
     cursorRight = tx - 8;
   }
 
@@ -1394,17 +1436,17 @@ async function renderProjectCard({ project, index, theme, mode, embedFont }) {
     )
     .join("");
 
-  const repoIcon = renderIconSvg(findIcon("repo"), 34, 30, 18, mode === "dark" ? t.accentStrong : t.squares[4]);
+  const repoIcon = renderIconSvg(findIcon("repo"), 34, 30, 18, t.muted);
 
   const body = `
 ${cardFrame(W, H, t)}
 <g class="p-card">
-  <rect x="26" y="22" width="34" height="34" rx="9" fill="${t.squares[0]}" stroke="${t.border}" stroke-width="1"/>
+  <rect x="26" y="22" width="34" height="34" rx="9" fill="${t.surface}" stroke="${t.border}" stroke-width="1"/>
   ${repoIcon}
   <text x="72" y="45" font-size="18" font-weight="700" fill="${t.text}">${esc(project.name)}</text>
   ${accentSquares}
   <!-- Corner arrow -->
-  <g transform="translate(${W - 42} 25)" fill="none" stroke="${t.accent}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(${W - 42} 25)" fill="none" stroke="${t.muted}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <line x1="2" y1="14" x2="14" y2="2"/>
     <polyline points="6 2 14 2 14 10"/>
   </g>
@@ -1428,13 +1470,13 @@ ${cardFrame(W, H, t)}
 }
 
 // 8. LINK BUTTON CARD (300 x 76 — shown at 23% width)
-async function renderLinkCard({ link, index, theme, mode, embedFont }) {
+async function renderLinkCard({ link, index, theme, embedFont }) {
   const W = 300;
   const H = 76;
   const t = theme;
   const fontCss = await embedFont(link.label, [700]);
   const icon = findIcon(link.icon || link.label);
-  const iconColor = mode === "dark" ? t.accentStrong : t.squares[4];
+  const iconColor = t.text;
 
   const delay = (index * 0.16).toFixed(2);
   const styles = `
@@ -1449,11 +1491,11 @@ async function renderLinkCard({ link, index, theme, mode, embedFont }) {
 
   const body = `
 <rect x="1" y="1" width="${W - 2}" height="${H - 2}" rx="14" fill="${t.card}" stroke="${t.border}" stroke-width="2"/>
-<rect x="16" y="16" width="44" height="44" rx="10" fill="${t.squares[0]}" stroke="${t.border}" stroke-width="1"/>
+<rect x="16" y="16" width="44" height="44" rx="10" fill="${t.surface}" stroke="${t.border}" stroke-width="1"/>
 ${renderIconSvg(icon, 26, 26, 24, iconColor)}
 <text x="74" y="45" font-size="17" font-weight="700" fill="${t.text}">${esc(link.label)}</text>
-<rect class="sq lk-dot" x="${W - 44}" y="33" width="9" height="9" rx="2.5" fill="${t.squares[2]}"/>
-<rect class="sq lk-dot" x="${W - 30}" y="33" width="9" height="9" rx="2.5" fill="${t.accentStrong}"/>
+<rect class="sq lk-dot" x="${W - 44}" y="33" width="9" height="9" rx="2.5" fill="${t.border}"/>
+<rect class="sq lk-dot" x="${W - 30}" y="33" width="9" height="9" rx="2.5" fill="${t.accent}"/>
 `;
 
   return svgShell({

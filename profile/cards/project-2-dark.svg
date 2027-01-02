@@ -31,25 +31,25 @@ text{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
 }
 </style>
 
-<rect x="1" y="1" width="628" height="218" rx="16" fill="#09130D" stroke="#1B3325" stroke-width="2"/>
+<rect x="1" y="1" width="628" height="218" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
 <g class="p-card">
-  <rect x="26" y="22" width="34" height="34" rx="9" fill="#112218" stroke="#1B3325" stroke-width="1"/>
-  <g transform="translate(34 30) scale(0.7500)" fill="none" stroke="#5CF28D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></g>
-  <text x="72" y="45" font-size="18" font-weight="700" fill="#F0FAF3">employee_manager</text>
-  <rect class="sq p-sq ps0" x="534" y="30" width="8" height="8" rx="2" fill="#144827"/><rect class="sq p-sq ps1" x="547" y="30" width="8" height="8" rx="2" fill="#1A7A3E"/><rect class="sq p-sq ps2" x="560" y="30" width="8" height="8" rx="2" fill="#26B857"/><rect class="sq p-sq ps3" x="573" y="30" width="8" height="8" rx="2" fill="#5CF28D"/>
+  <rect x="26" y="22" width="34" height="34" rx="9" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+  <g transform="translate(34 30) scale(0.7500)" fill="none" stroke="#8B949E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></g>
+  <text x="72" y="45" font-size="18" font-weight="700" fill="#E6EDF3">employee_manager</text>
+  <rect class="sq p-sq ps0" x="534" y="30" width="8" height="8" rx="2" fill="#0E4429"/><rect class="sq p-sq ps1" x="547" y="30" width="8" height="8" rx="2" fill="#006D32"/><rect class="sq p-sq ps2" x="560" y="30" width="8" height="8" rx="2" fill="#26A641"/><rect class="sq p-sq ps3" x="573" y="30" width="8" height="8" rx="2" fill="#39D353"/>
   <!-- Corner arrow -->
-  <g transform="translate(588 25)" fill="none" stroke="#26B857" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <g transform="translate(588 25)" fill="none" stroke="#8B949E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
     <line x1="2" y1="14" x2="14" y2="2"/>
     <polyline points="6 2 14 2 14 10"/>
   </g>
-  <line x1="28" y1="68" x2="602" y2="68" stroke="#1B3325" stroke-width="1"/>
-  <text x="30" y="98" font-size="14" font-weight="400" fill="#88AB96">Employee management application built with Python and</text><text x="30" y="120" font-size="14" font-weight="400" fill="#88AB96">MongoDB Atlas.</text>
+  <line x1="28" y1="68" x2="602" y2="68" stroke="#30363D" stroke-width="1"/>
+  <text x="30" y="98" font-size="14" font-weight="400" fill="#8B949E">Employee management application built with Python and</text><text x="30" y="120" font-size="14" font-weight="400" fill="#8B949E">MongoDB Atlas.</text>
   <!-- Bottom bar -->
-  <rect x="30" y="170" width="12" height="12" rx="3" fill="#2DD4BF"/>
-  <text x="49" y="181" font-size="13" font-weight="700" fill="#F0FAF3">Python</text>
-  <rect x="479.2" y="164" width="120.8" height="26" rx="6" fill="#112419" stroke="#1B3325" stroke-width="1"/>
-<text x="539.6" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5CF28D">MongoDB Atlas</text><rect x="403.6" y="164" width="67.6" height="26" rx="6" fill="#112419" stroke="#1B3325" stroke-width="1"/>
-<text x="437.4" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="#5CF28D">Python</text>
+  <rect x="30" y="170" width="12" height="12" rx="3" fill="#E3B341"/>
+  <text x="49" y="181" font-size="13" font-weight="700" fill="#E6EDF3">Python</text>
+  <rect x="479.2" y="164" width="120.8" height="26" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+<text x="539.6" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="#8B949E">MongoDB Atlas</text><rect x="403.6" y="164" width="67.6" height="26" rx="6" fill="#161B22" stroke="#30363D" stroke-width="1"/>
+<text x="437.4" y="181" text-anchor="middle" font-size="11.5" font-weight="400" fill="#8B949E">Python</text>
 </g>
 
 </svg>

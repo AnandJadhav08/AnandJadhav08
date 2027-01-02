@@ -28,34 +28,34 @@ text{font-family:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace}
 }
 </style>
 
-<rect x="1" y="1" width="1278" height="90" rx="16" fill="#09130D" stroke="#1B3325" stroke-width="2"/>
-<rect x="34" y="40" width="11" height="11" rx="2.5" fill="#26B857"/>
-<text x="56" y="51" font-size="16" font-weight="700" fill="#F0FAF3">$ git push origin main</text>
-<rect x="330" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb0" x="330" y="38" width="20" height="16" rx="3.5" fill="#144827"/><rect x="356" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb1" x="356" y="38" width="20" height="16" rx="3.5" fill="#144827"/><rect x="382" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb2" x="382" y="38" width="20" height="16" rx="3.5" fill="#144827"/><rect x="408" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb3" x="408" y="38" width="20" height="16" rx="3.5" fill="#144827"/><rect x="434" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb4" x="434" y="38" width="20" height="16" rx="3.5" fill="#144827"/><rect x="460" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb5" x="460" y="38" width="20" height="16" rx="3.5" fill="#144827"/><rect x="486" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb6" x="486" y="38" width="20" height="16" rx="3.5" fill="#1A7A3E"/><rect x="512" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb7" x="512" y="38" width="20" height="16" rx="3.5" fill="#1A7A3E"/><rect x="538" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb8" x="538" y="38" width="20" height="16" rx="3.5" fill="#1A7A3E"/><rect x="564" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb9" x="564" y="38" width="20" height="16" rx="3.5" fill="#1A7A3E"/><rect x="590" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb10" x="590" y="38" width="20" height="16" rx="3.5" fill="#1A7A3E"/><rect x="616" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb11" x="616" y="38" width="20" height="16" rx="3.5" fill="#1A7A3E"/><rect x="642" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb12" x="642" y="38" width="20" height="16" rx="3.5" fill="#1A7A3E"/><rect x="668" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb13" x="668" y="38" width="20" height="16" rx="3.5" fill="#26B857"/><rect x="694" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb14" x="694" y="38" width="20" height="16" rx="3.5" fill="#26B857"/><rect x="720" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb15" x="720" y="38" width="20" height="16" rx="3.5" fill="#26B857"/><rect x="746" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb16" x="746" y="38" width="20" height="16" rx="3.5" fill="#26B857"/><rect x="772" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb17" x="772" y="38" width="20" height="16" rx="3.5" fill="#26B857"/><rect x="798" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb18" x="798" y="38" width="20" height="16" rx="3.5" fill="#26B857"/><rect x="824" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb19" x="824" y="38" width="20" height="16" rx="3.5" fill="#26B857"/><rect x="850" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb20" x="850" y="38" width="20" height="16" rx="3.5" fill="#5CF28D"/><rect x="876" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb21" x="876" y="38" width="20" height="16" rx="3.5" fill="#5CF28D"/><rect x="902" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb22" x="902" y="38" width="20" height="16" rx="3.5" fill="#5CF28D"/><rect x="928" y="38" width="20" height="16" rx="3.5" fill="#112218"/>
-<rect class="sq f-bar fb23" x="928" y="38" width="20" height="16" rx="3.5" fill="#5CF28D"/>
-<text class="f-done" x="1244" y="51" text-anchor="end" font-size="15" font-weight="700" fill="#5CF28D">Everything up-to-date</text>
+<rect x="1" y="1" width="1278" height="90" rx="16" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+<rect x="34" y="40" width="11" height="11" rx="2.5" fill="#3FB950"/>
+<text x="56" y="51" font-size="16" font-weight="700" fill="#E6EDF3">$ git push origin main</text>
+<rect x="330" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb0" x="330" y="38" width="20" height="16" rx="3.5" fill="#0E4429"/><rect x="356" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb1" x="356" y="38" width="20" height="16" rx="3.5" fill="#0E4429"/><rect x="382" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb2" x="382" y="38" width="20" height="16" rx="3.5" fill="#0E4429"/><rect x="408" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb3" x="408" y="38" width="20" height="16" rx="3.5" fill="#0E4429"/><rect x="434" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb4" x="434" y="38" width="20" height="16" rx="3.5" fill="#0E4429"/><rect x="460" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb5" x="460" y="38" width="20" height="16" rx="3.5" fill="#0E4429"/><rect x="486" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb6" x="486" y="38" width="20" height="16" rx="3.5" fill="#006D32"/><rect x="512" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb7" x="512" y="38" width="20" height="16" rx="3.5" fill="#006D32"/><rect x="538" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb8" x="538" y="38" width="20" height="16" rx="3.5" fill="#006D32"/><rect x="564" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb9" x="564" y="38" width="20" height="16" rx="3.5" fill="#006D32"/><rect x="590" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb10" x="590" y="38" width="20" height="16" rx="3.5" fill="#006D32"/><rect x="616" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb11" x="616" y="38" width="20" height="16" rx="3.5" fill="#006D32"/><rect x="642" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb12" x="642" y="38" width="20" height="16" rx="3.5" fill="#006D32"/><rect x="668" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb13" x="668" y="38" width="20" height="16" rx="3.5" fill="#26A641"/><rect x="694" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb14" x="694" y="38" width="20" height="16" rx="3.5" fill="#26A641"/><rect x="720" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb15" x="720" y="38" width="20" height="16" rx="3.5" fill="#26A641"/><rect x="746" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb16" x="746" y="38" width="20" height="16" rx="3.5" fill="#26A641"/><rect x="772" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb17" x="772" y="38" width="20" height="16" rx="3.5" fill="#26A641"/><rect x="798" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb18" x="798" y="38" width="20" height="16" rx="3.5" fill="#26A641"/><rect x="824" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb19" x="824" y="38" width="20" height="16" rx="3.5" fill="#26A641"/><rect x="850" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb20" x="850" y="38" width="20" height="16" rx="3.5" fill="#39D353"/><rect x="876" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb21" x="876" y="38" width="20" height="16" rx="3.5" fill="#56D364"/><rect x="902" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb22" x="902" y="38" width="20" height="16" rx="3.5" fill="#56D364"/><rect x="928" y="38" width="20" height="16" rx="3.5" fill="#161B22"/>
+<rect class="sq f-bar fb23" x="928" y="38" width="20" height="16" rx="3.5" fill="#56D364"/>
+<text class="f-done" x="1244" y="51" text-anchor="end" font-size="15" font-weight="700" fill="#56D364">Everything up-to-date</text>
 
 </svg>
